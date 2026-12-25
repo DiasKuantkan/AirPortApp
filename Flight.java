@@ -1,7 +1,7 @@
 public class Flight {
     String number;
 
-    String departureTime;
+    java.time.ZonedDateTime departureTime;
 
     String gate;
 
