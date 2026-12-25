@@ -5,7 +5,7 @@ public class Flight {
 
     String gate;
 
-    // terminal
+    String terminal;
 
     FlightStatus status = FlightStatus.SCHEDULED;
 }
