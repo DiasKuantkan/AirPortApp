@@ -1,0 +1,7 @@
+import java.time.ZonedDateTime;
+
+public class Boarding {
+    static boolean canBoard(Flight f, ZonedDateTime checkIn, boolean securityPassed) {
+        return true;
+    }
+}
