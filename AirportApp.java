@@ -14,7 +14,7 @@ public class AirportApp {
     static void add(String number, int hours, String terminal, FlightStatus status) {
         Flight f = new Flight();
         f.number = number;
-        f.departureTime = ZonedDateTime.now().plusHours(hours);
+        f.departureTime = f.departureTime.plusHours(hours);
         f.terminal = terminal;
         f.status = status;
         flights.add(f);
