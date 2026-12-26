@@ -8,4 +8,8 @@ public class FlightService {
     static List<Flight> delayed(List<Flight> flights) {
         return flights.stream().filter(f -> f.status == FlightStatus.DELAYED).toList();
     }
+
+    static List<Flight> cancelledFlights(List<Flight> flights) {
+        return flights.stream().filter(f -> f.status == FlightStatus.CANCELLED).toList();
+    }
 }
